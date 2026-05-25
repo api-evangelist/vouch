@@ -1,0 +1,71 @@
+aid: vouch
+name: Vouch
+description: >-
+  Vouch is a San Francisco-based business insurance brokerage built for
+  startups and high-growth companies, headquartered at 250 Montgomery Street,
+  Suite 650. Co-founded by Sam Hodges and Travis Hedge, Vouch positions
+  itself as the insurance broker for leaders building what's next, with the
+  tagline "Ambition Insured." The company has raised $225M+ from Ribbit
+  Capital, Redpoint, Y Combinator, Index Ventures, and other investors, and
+  serves more than 6,000 insured companies across four industry verticals:
+  Technology (AI, SaaS, Fintech, Cybersecurity, Hardware, DevTools, eCommerce,
+  Crypto), Healthcare & Life Sciences (HealthTech), Financial Services
+  (Venture Capital, Hedge Funds, Asset Management), and Professional Services
+  (Architecture/Engineering, Management Consulting, Accounting, IT
+  Consulting, Creative). Vouch's offering combines a tech-enabled brokerage
+  workflow — including same-day quoting for 81% of submissions — with
+  programs covering founder and investor protection, contract requirements
+  review, workforce compliance, comprehensive coverage review, and claims
+  advocacy. Vouch operates as an insurance broker rather than a developer
+  platform and does not publish a public API, SDK, or developer portal; its
+  only public GitHub artifact is Quadipy, a small Python utility for
+  transforming structured data into RDF graph format, indicating an internal
+  knowledge-graph practice but no externally consumable API surface.
+type: Index
+position: Provider
+access: 3rd-Party
+image: https://kinlane-productions.s3.amazonaws.com/apis-json/apis-json-logo.jpg
+tags:
+  - Insurance
+  - Business Insurance
+  - Startup Insurance
+  - Insurtech
+  - Brokerage
+  - Risk Management
+  - Founders
+  - Venture Capital
+  - Technology
+  - Healthcare
+  - Life Sciences
+  - Financial Services
+  - Professional Services
+  - San Francisco
+url: https://raw.githubusercontent.com/api-evangelist/vouch/refs/heads/main/apis.yml
+created: '2026-05-25'
+modified: '2026-05-25'
+specificationVersion: '0.20'
+apis: []
+common:
+  - type: Website
+    url: https://vouch.us
+  - type: Technology
+    url: https://vouch.us/technology
+  - type: HealthcareAndLifeSciences
+    url: https://vouch.us/healthcare-life-sciences
+  - type: FinancialServices
+    url: https://vouch.us/financial-services
+  - type: ProfessionalServices
+    url: https://vouch.us/professional-services
+  - type: About
+    url: https://vouch.us/about
+  - type: Careers
+    url: https://vouch.us/careers
+  - type: GitHub
+    url: https://github.com/vouch-insurance
+  - type: Quadipy
+    url: https://github.com/vouch-insurance/quadipy
+  - type: LinkedIn
+    url: https://www.linkedin.com/company/vouch-insurance
+maintainers:
+  - FN: Kin Lane
+    email: kin@apievangelist.com
