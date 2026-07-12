@@ -46,6 +46,8 @@ modified: '2026-05-25'
 specificationVersion: '0.20'
 apis: []
 common:
+  - type: DomainSecurity
+    url: security/vouch-domain-security.yml
   - type: Website
     url: https://vouch.us
   - type: Technology
@@ -66,6 +68,8 @@ common:
     url: https://github.com/vouch-insurance/quadipy
   - type: LinkedIn
     url: https://www.linkedin.com/company/vouch-insurance
+  - url: https://vouch.us/blog
+    type: Blog
 maintainers:
   - FN: Kin Lane
     email: kin@apievangelist.com
